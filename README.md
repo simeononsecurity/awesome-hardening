@@ -42,6 +42,7 @@ Commit recency does not establish maintenance quality. Review the source version
 - [ansible-collection-hardening](https://github.com/dev-sec/ansible-collection-hardening) - This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL
 - [Hardening](https://github.com/konstruktoid/hardening) - Bash Scripts and Ansible Playbooks. Works on Debian and RHEL Based Distros
 - [NoctHost sshd_config generator](https://nocthost.com/tools/sshd-config-generator) - Browser tool that builds a hardened OpenSSH server config (drop-in or full sshd_config) for OpenSSH 8.5+ on Ubuntu, Debian and other distributions: key-only login, root login off, AllowUsers, timeouts, modern ciphers. Production servers; validate with `sshd -t` and keep a session open before reloading.
+- [Linux Hardening by Threat Model (secure-os.org)](https://secure-os.org/articles/linux-hardening/) - Written guide, not a script: commented sysctl parameters, AppArmor vs SELinux, kernel boot parameters, filesystem and service hardening, and a checklist per threat model. Notes distro-specific keys (Debian `kernel.unprivileged_userns_clone`, Ubuntu 24.04 AppArmor user-namespace restriction) and what each setting can break (Flatpak, browser sandboxes). Desktop and server, production use after testing. Source reviewed December 2026.
 
 ## VMWare Hardening
 - [vmware-stig-powercli](https://github.com/simeononsecurity/vmware-stig-powercli) - PowerCLI Check and Remediation scripts for VMware
