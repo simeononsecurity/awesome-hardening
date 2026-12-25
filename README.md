@@ -41,6 +41,7 @@ Commit recency does not establish maintenance quality. Review the source version
 ## Linux Hardening
 - [ansible-collection-hardening](https://github.com/dev-sec/ansible-collection-hardening) - This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL
 - [Hardening](https://github.com/konstruktoid/hardening) - Bash Scripts and Ansible Playbooks. Works on Debian and RHEL Based Distros
+- [Neckrez SSH hardening generator](https://neckrez.tech/tools/sshd-config-generator) - Browser tool that builds a sshd_config drop-in or full file for Ubuntu and Debian servers: key-only login, root login rules, AllowUsers, timeouts and optional modern ciphers (OpenSSH 7.4+). Shows the commands to test with `sshd -t` and reload; keep a session open while testing.
 - [NoctHost sshd_config generator](https://nocthost.com/tools/sshd-config-generator) - Browser tool that builds a hardened OpenSSH server config (drop-in or full sshd_config) for OpenSSH 8.5+ on Ubuntu, Debian and other distributions: key-only login, root login off, AllowUsers, timeouts, modern ciphers. Production servers; validate with `sshd -t` and keep a session open before reloading.
 
 ## VMWare Hardening
